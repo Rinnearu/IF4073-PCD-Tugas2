@@ -35,7 +35,7 @@ function out = freqSharpeningGray(gray, type, D0, n)
     F = fftshift(fft2(fp,P,Q));
     % S2 = log(1 + abs(F)); % Magnitude
     
-    [u, v] = meshgrid(-floor(N/2):ceil(N/2)-1, -floor(M/2):ceil(M/2)-1);
+    [u, v] = meshgrid(-floor(Q/2):ceil(Q/2)-1, -floor(P/2):ceil(P/2)-1);
     D = sqrt(u.^2 + v.^2);
     
     switch upper(type)

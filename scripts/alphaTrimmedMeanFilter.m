@@ -9,7 +9,7 @@ function output = alphaTrimmedMeanFilter(img, n)
         for j = 1:N
             window = padded(i:i+n-1, j:j+n-1);
             sortedVals = sort(window(:));
-            trimmed = sortedVals(d/2+1:end-d/2);
+            trimmed = sortedVals(n/2+1:end-n/2);
             output(i,j) = mean(trimmed);
         end
     end
